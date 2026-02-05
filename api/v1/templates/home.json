@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "version": "1.0",
+    "locale": "hu-HU",
+    "generatedAt": "2026-02-05T17:05:00Z"
+  },
+  "data": {
+    "header": {
+      "title": "Üdv újra 👋",
+      "subtitle": "Nézz körül a legfrissebb tartalmak között"
+    },
+    "quickActions": [
+      {
+        "id": "search",
+        "title": "Keresés",
+        "icon": "magnifyingglass",
+        "deeplink": "app://search"
+      },
+      {
+        "id": "favorites",
+        "title": "Kedvencek",
+        "icon": "heart.fill",
+        "deeplink": "app://favorites"
+      },
+      {
+        "id": "profile",
+        "title": "Profil",
+        "icon": "person.crop.circle",
+        "deeplink": "app://profile"
+      }
+    ],
+    "sections": [
+      {
+        "type": "featured",
+        "title": "Kiemelt ajánlat",
+        "items": [
+          {
+            "id": "feat-001",
+            "title": "Senior iOS fejlesztő",
+            "company": "TechNova",
+            "location": "Remote",
+            "highlight": true
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "title": "Legújabb lehetőségek",
+        "items": [
+          {
+            "id": "job-101",
+            "title": "Frontend fejlesztő",
+            "company": "Creative Labs",
+            "location": "Budapest"
+          },
+          {
+            "id": "job-102",
+            "title": "Backend fejlesztő",
+            "company": "CloudWorks",
+            "location": "Szeged"
+          },
+          {
+            "id": "job-103",
+            "title": "Mobile developer",
+            "company": "Appify",
+            "location": "Remote"
+          }
+        ]
+      }
+    ],
+    "footer": {
+      "text": "Frissítve naponta",
+      "cta": {
+        "title": "Összes megtekintése",
+        "deeplink": "app://jobs"
+      }
+    }
+  }
+}
